@@ -1,0 +1,1652 @@
+{
+  "trained_at": "2026-12-04T12:22:13.062291+00:00",
+  "dataset_rows": 13345,
+  "geographic_split": {
+    "group_column": "taluk",
+    "train_groups": [
+      "Chitradurga",
+      "Hiriyuru",
+      "Holalkere"
+    ],
+    "val_groups": [
+      "Challakere"
+    ],
+    "test_groups": [
+      "Hosadurga"
+    ],
+    "train_rows": 7106,
+    "val_rows": 2807,
+    "test_rows": 3432
+  },
+  "baseline_oc_rule": {
+    "geo_val": {
+      "accuracy": 0.814,
+      "macro_f1": 0.3569,
+      "low_recall": 0.8109,
+      "per_class": {
+        "LOW": {
+          "precision": 1.0,
+          "recall": 0.8109,
+          "f1": 0.8956,
+          "support": 2750
+        },
+        "MEDIUM": {
+          "precision": 0.0963,
+          "recall": 0.9649,
+          "f1": 0.1752,
+          "support": 57
+        },
+        "HIGH": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2230,
+          516,
+          4
+        ],
+        [
+          0,
+          55,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ],
+      "roc_auc": null
+    },
+    "geo_test": {
+      "accuracy": 0.8374,
+      "macro_f1": 0.4341,
+      "low_recall": 0.8285,
+      "per_class": {
+        "LOW": {
+          "precision": 1.0,
+          "recall": 0.8285,
+          "f1": 0.9062,
+          "support": 3248
+        },
+        "MEDIUM": {
+          "precision": 0.2473,
+          "recall": 0.9946,
+          "f1": 0.3961,
+          "support": 184
+        },
+        "HIGH": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2691,
+          557,
+          0
+        ],
+        [
+          0,
+          183,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ],
+      "roc_auc": null
+    },
+    "stratified_test": {
+      "accuracy": 0.8526,
+      "macro_f1": 0.4092,
+      "low_recall": 0.8481,
+      "per_class": {
+        "LOW": {
+          "precision": 1.0,
+          "recall": 0.8481,
+          "f1": 0.9178,
+          "support": 1935
+        },
+        "MEDIUM": {
+          "precision": 0.1838,
+          "recall": 0.9851,
+          "f1": 0.3099,
+          "support": 67
+        },
+        "HIGH": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1641,
+          293,
+          1
+        ],
+        [
+          0,
+          66,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ],
+      "roc_auc": null
+    }
+  },
+  "full_feature_models": {
+    "logistic_regression": {
+      "imbalance_strategy": "none",
+      "geo_val": {
+        "accuracy": 0.9793,
+        "macro_f1": 0.8241,
+        "low_recall": 0.9793,
+        "per_class": {
+          "LOW": {
+            "precision": 0.9996,
+            "recall": 0.9793,
+            "f1": 0.9893,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.4956,
+            "recall": 0.9825,
+            "f1": 0.6588,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2693,
+            57,
+            0
+          ],
+          [
+            1,
+            56,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9878
+      },
+      "geo_test": {
+        "accuracy": 0.9971,
+        "macro_f1": 0.9858,
+        "low_recall": 0.9978,
+        "per_class": {
+          "LOW": {
+            "precision": 0.9991,
+            "recall": 0.9978,
+            "f1": 0.9985,
+            "support": 3248
+          },
+          "MEDIUM": {
+            "precision": 0.9628,
+            "recall": 0.9837,
+            "f1": 0.9731,
+            "support": 184
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3241,
+            7,
+            0
+          ],
+          [
+            3,
+            181,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9987
+      },
+      "stratified_test": {
+        "accuracy": 0.993,
+        "macro_f1": 0.9443,
+        "low_recall": 0.9974,
+        "per_class": {
+          "LOW": {
+            "precision": 0.9954,
+            "recall": 0.9974,
+            "f1": 0.9964,
+            "support": 1935
+          },
+          "MEDIUM": {
+            "precision": 0.9206,
+            "recall": 0.8657,
+            "f1": 0.8923,
+            "support": 67
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1930,
+            5,
+            0
+          ],
+          [
+            9,
+            58,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9987
+      }
+    },
+    "random_forest": {
+      "imbalance_strategy": "none",
+      "geo_val": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9983
+      },
+      "geo_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "low_recall": 1.0,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3248
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 184
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3248,
+            0,
+            0
+          ],
+          [
+            0,
+            184,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      },
+      "stratified_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "low_recall": 1.0,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1935
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 67
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1935,
+            0,
+            0
+          ],
+          [
+            0,
+            67,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      }
+    },
+    "xgboost": {
+      "imbalance_strategy": "none",
+      "geo_val": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9946
+      },
+      "geo_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "low_recall": 1.0,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3248
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 184
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3248,
+            0,
+            0
+          ],
+          [
+            0,
+            184,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      },
+      "stratified_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "low_recall": 1.0,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1935
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 67
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1935,
+            0,
+            0
+          ],
+          [
+            0,
+            67,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      }
+    }
+  },
+  "minimal_feature_models": {
+    "logistic_regression": {
+      "imbalance_strategy": "class_weight",
+      "geo_val": {
+        "accuracy": 0.9576,
+        "macro_f1": 0.7336,
+        "low_recall": 0.9567,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9567,
+            "f1": 0.9779,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.3239,
+            "recall": 1.0,
+            "f1": 0.4893,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2631,
+            119,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.99
+      },
+      "geo_test": {
+        "accuracy": 0.9843,
+        "macro_f1": 0.9318,
+        "low_recall": 0.9834,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9834,
+            "f1": 0.9916,
+            "support": 3248
+          },
+          "MEDIUM": {
+            "precision": 0.7731,
+            "recall": 1.0,
+            "f1": 0.872,
+            "support": 184
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3194,
+            54,
+            0
+          ],
+          [
+            0,
+            184,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      },
+      "stratified_test": {
+        "accuracy": 0.977,
+        "macro_f1": 0.8662,
+        "low_recall": 0.9762,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9762,
+            "f1": 0.988,
+            "support": 1935
+          },
+          "MEDIUM": {
+            "precision": 0.5929,
+            "recall": 1.0,
+            "f1": 0.7444,
+            "support": 67
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1889,
+            46,
+            0
+          ],
+          [
+            0,
+            67,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9982
+      }
+    },
+    "random_forest": {
+      "imbalance_strategy": "class_weight",
+      "geo_val": {
+        "accuracy": 0.984,
+        "macro_f1": 0.8544,
+        "low_recall": 0.9836,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9836,
+            "f1": 0.9918,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.5588,
+            "recall": 1.0,
+            "f1": 0.717,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2705,
+            45,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9986
+      },
+      "geo_test": {
+        "accuracy": 0.9997,
+        "macro_f1": 0.9986,
+        "low_recall": 0.9997,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9997,
+            "f1": 0.9998,
+            "support": 3248
+          },
+          "MEDIUM": {
+            "precision": 0.9946,
+            "recall": 1.0,
+            "f1": 0.9973,
+            "support": 184
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3247,
+            1,
+            0
+          ],
+          [
+            0,
+            184,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      },
+      "stratified_test": {
+        "accuracy": 0.9995,
+        "macro_f1": 0.9962,
+        "low_recall": 0.9995,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9995,
+            "f1": 0.9997,
+            "support": 1935
+          },
+          "MEDIUM": {
+            "precision": 0.9853,
+            "recall": 1.0,
+            "f1": 0.9926,
+            "support": 67
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1934,
+            1,
+            0
+          ],
+          [
+            0,
+            67,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9999
+      }
+    },
+    "xgboost": {
+      "imbalance_strategy": "class_weight",
+      "geo_val": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9955
+      },
+      "geo_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "low_recall": 1.0,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3248
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 184
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3248,
+            0,
+            0
+          ],
+          [
+            0,
+            184,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      },
+      "stratified_test": {
+        "accuracy": 0.999,
+        "macro_f1": 0.9923,
+        "low_recall": 0.9995,
+        "per_class": {
+          "LOW": {
+            "precision": 0.9995,
+            "recall": 0.9995,
+            "f1": 0.9995,
+            "support": 1935
+          },
+          "MEDIUM": {
+            "precision": 0.9851,
+            "recall": 0.9851,
+            "f1": 0.9851,
+            "support": 67
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1934,
+            1,
+            0
+          ],
+          [
+            1,
+            66,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      }
+    }
+  },
+  "imbalance_study": {
+    "none": {
+      "logistic_regression": {
+        "accuracy": 0.9793,
+        "macro_f1": 0.8241,
+        "low_recall": 0.9793,
+        "per_class": {
+          "LOW": {
+            "precision": 0.9996,
+            "recall": 0.9793,
+            "f1": 0.9893,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.4956,
+            "recall": 0.9825,
+            "f1": 0.6588,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2693,
+            57,
+            0
+          ],
+          [
+            1,
+            56,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9878
+      },
+      "random_forest": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9983
+      },
+      "xgboost": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9946
+      }
+    },
+    "class_weight": {
+      "logistic_regression": {
+        "accuracy": 0.9548,
+        "macro_f1": 0.7247,
+        "low_recall": 0.9538,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9538,
+            "f1": 0.9764,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.3098,
+            "recall": 1.0,
+            "f1": 0.473,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2623,
+            127,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9876
+      },
+      "random_forest": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9984
+      },
+      "xgboost": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.996
+      }
+    },
+    "smote": {
+      "logistic_regression": {
+        "accuracy": 0.9633,
+        "macro_f1": 0.7531,
+        "low_recall": 0.9625,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9625,
+            "f1": 0.9809,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.3563,
+            "recall": 1.0,
+            "f1": 0.5253,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2647,
+            103,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.989
+      },
+      "random_forest": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.9986
+      },
+      "xgboost": {
+        "accuracy": 0.9847,
+        "macro_f1": 0.8591,
+        "low_recall": 0.9844,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 0.9844,
+            "f1": 0.9921,
+            "support": 2750
+          },
+          "MEDIUM": {
+            "precision": 0.57,
+            "recall": 1.0,
+            "f1": 0.7261,
+            "support": 57
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2707,
+            43,
+            0
+          ],
+          [
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 0.996
+      }
+    }
+  },
+  "cross_validation": {
+    "full": {
+      "folds": 5,
+      "mean_accuracy": 0.9999,
+      "std_accuracy": 0.0003,
+      "mean_macro_f1": 0.9989,
+      "std_macro_f1": 0.0023,
+      "mean_low_recall": 0.9998
+    },
+    "minimal": {
+      "folds": 5,
+      "mean_accuracy": 0.9994,
+      "std_accuracy": 0.0004,
+      "mean_macro_f1": 0.9954,
+      "std_macro_f1": 0.0029,
+      "mean_low_recall": 0.9994
+    }
+  },
+  "selected_models": {
+    "full": {
+      "model_name": "random_forest",
+      "imbalance_strategy": "none",
+      "version": "1.0.0",
+      "feature_columns": [
+        "P",
+        "K",
+        "OC",
+        "pH",
+        "EC",
+        "S",
+        "Zn",
+        "Fe",
+        "B",
+        "Cu",
+        "Mn",
+        "log1p_S",
+        "log1p_Zn",
+        "log1p_Fe",
+        "log1p_B",
+        "log1p_Cu",
+        "log1p_Mn",
+        "OC_P_ratio",
+        "OC_K_ratio",
+        "P_K_ratio",
+        "pH_EC_interaction",
+        "pH_deviation",
+        "agro_climatic_zone"
+      ],
+      "geo_test_metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "low_recall": 1.0,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3248
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 184
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3248,
+            0,
+            0
+          ],
+          [
+            0,
+            184,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      }
+    },
+    "minimal": {
+      "model_name": "xgboost",
+      "imbalance_strategy": "class_weight",
+      "version": "1.0.0",
+      "feature_columns": [
+        "pH",
+        "EC",
+        "OC",
+        "pH_EC_interaction",
+        "pH_deviation",
+        "agro_climatic_zone"
+      ],
+      "geo_test_metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "low_recall": 1.0,
+        "per_class": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3248
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 184
+          },
+          "HIGH": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3248,
+            0,
+            0
+          ],
+          [
+            0,
+            184,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "roc_auc": 1.0
+      }
+    }
+  }
+}

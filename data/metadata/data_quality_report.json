@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-04T12:20:40.920845+00:00",
+  "raw_row_count": 16002,
+  "duplicate_sample_ids_removed": 135,
+  "duplicate_rows_removed": 2450,
+  "missing_or_zero_nitrogen_count": 27,
+  "abnormal_values_nulled": {
+    "N": 1,
+    "P": 1,
+    "K": 2,
+    "OC": 1,
+    "pH": 24,
+    "EC": 4,
+    "Zn": 10,
+    "Mn": 5
+  },
+  "missing_core_minimal_removed": 44,
+  "iqr_outlier_counts": {
+    "N": 209,
+    "P": 146,
+    "K": 20,
+    "OC": 69,
+    "pH": 1222,
+    "EC": 377,
+    "S": 314,
+    "Zn": 808,
+    "Fe": 685,
+    "B": 358,
+    "Cu": 1010,
+    "Mn": 831
+  },
+  "cleaned_row_count": 13345,
+  "class_distribution": {
+    "LOW": 12900,
+    "MEDIUM": 445
+  },
+  "district_distribution": {
+    "Chitradurga": 13345
+  },
+  "taluk_distribution": {
+    "Hosadurga": 3432,
+    "Challakere": 2807,
+    "Hiriyuru": 2802,
+    "Chitradurga": 2584,
+    "Holalkere": 1720
+  },
+  "source_file": "karnataka_nfsm_shc.csv",
+  "cleaned_file": "shc_cleaned.csv",
+  "features_file": "shc_features.csv"
+}

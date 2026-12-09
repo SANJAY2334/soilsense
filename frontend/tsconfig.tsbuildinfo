@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/authpage.tsx","./src/components/homepage.tsx","./src/components/modelsevaluationview.tsx","./src/components/predictionresultview.tsx","./src/hooks/usespeech.ts","./src/locales/translations.ts","./src/offline/db.ts","./src/services/api.ts"],"version":"5.9.3"}

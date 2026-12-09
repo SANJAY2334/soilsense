@@ -1,0 +1,116 @@
+[
+  {
+    "crop_code": "paddy",
+    "crop_name_en": "Paddy (Rice)",
+    "crop_name_kn": "ಭತ್ತ",
+    "crop_type": "cereal",
+    "is_legume": false,
+    "rdf_n_kg_ha": 100.0,
+    "rdf_p2o5_kg_ha": 50.0,
+    "rdf_k2o_kg_ha": 50.0,
+    "source": "UAS Bengaluru Package of Practices (Irrigated Medium-Duration Paddy)",
+    "split_schedule_en": [
+      {"stage": "Basal (At transplanting/sowing)", "dap_pct": 100, "urea_pct": 50, "mop_pct": 100},
+      {"stage": "Top-dressing 1 (25-30 DAT: Active tillering)", "dap_pct": 0, "urea_pct": 25, "mop_pct": 0},
+      {"stage": "Top-dressing 2 (45-55 DAT: Panicle initiation)", "dap_pct": 0, "urea_pct": 25, "mop_pct": 0}
+    ],
+    "split_schedule_kn": [
+      {"stage": "ಮೂಲ ಗೊಬ್ಬರ (ನಾಟಿ ಸಮಯದಲ್ಲಿ)", "dap_pct": 100, "urea_pct": 50, "mop_pct": 100},
+      {"stage": "ಮೇಲು ಗೊಬ್ಬರ 1 (25-30 ದಿನಗಳು: ತೆಂಡೆ ಒಡೆಯುವ ಹಂತ)", "dap_pct": 0, "urea_pct": 25, "mop_pct": 0},
+      {"stage": "ಮೇಲು ಗೊಬ್ಬರ 2 (45-55 ದಿನಗಳು: ತೆನೆ ಬರುವ ಹಂತ)", "dap_pct": 0, "urea_pct": 25, "mop_pct": 0}
+    ]
+  },
+  {
+    "crop_code": "maize",
+    "crop_name_en": "Maize",
+    "crop_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "crop_type": "cereal",
+    "is_legume": false,
+    "rdf_n_kg_ha": 150.0,
+    "rdf_p2o5_kg_ha": 75.0,
+    "rdf_k2o_kg_ha": 40.0,
+    "source": "UAS Bengaluru Package of Practices (Irrigated Hybrid Maize)",
+    "split_schedule_en": [
+      {"stage": "Basal (At sowing)", "dap_pct": 100, "urea_pct": 50, "mop_pct": 100},
+      {"stage": "Top-dressing 1 (25-30 DAS: Knee-high stage)", "dap_pct": 0, "urea_pct": 25, "mop_pct": 0},
+      {"stage": "Top-dressing 2 (45-50 DAS: Tasseling stage)", "dap_pct": 0, "urea_pct": 25, "mop_pct": 0}
+    ],
+    "split_schedule_kn": [
+      {"stage": "ಮೂಲ ಗೊಬ್ಬರ (ಬಿತ್ತನೆ ಸಮಯದಲ್ಲಿ)", "dap_pct": 100, "urea_pct": 50, "mop_pct": 100},
+      {"stage": "ಮೇಲು ಗೊಬ್ಬರ 1 (25-30 ದಿನಗಳು: ಮೊಣಕಾಲು ಎತ್ತರ ಹಂತ)", "dap_pct": 0, "urea_pct": 25, "mop_pct": 0},
+      {"stage": "ಮೇಲು ಗೊಬ್ಬರ 2 (45-50 ದಿನಗಳು: ಹೂ ಬರುವ ಹಂತ)", "dap_pct": 0, "urea_pct": 25, "mop_pct": 0}
+    ]
+  },
+  {
+    "crop_code": "ragi",
+    "crop_name_en": "Ragi (Finger Millet)",
+    "crop_name_kn": "ರಾಗಿ",
+    "crop_type": "cereal",
+    "is_legume": false,
+    "rdf_n_kg_ha": 100.0,
+    "rdf_p2o5_kg_ha": 50.0,
+    "rdf_k2o_kg_ha": 50.0,
+    "source": "UAS Bengaluru Package of Practices (Irrigated Ragi)",
+    "split_schedule_en": [
+      {"stage": "Basal (At sowing/transplanting)", "dap_pct": 100, "urea_pct": 50, "mop_pct": 100},
+      {"stage": "Top-dressing (30-35 DAS/DAT)", "dap_pct": 0, "urea_pct": 50, "mop_pct": 0}
+    ],
+    "split_schedule_kn": [
+      {"stage": "ಮೂಲ ಗೊಬ್ಬರ (ಬಿತ್ತನೆ/ನಾಟಿ ಸಮಯದಲ್ಲಿ)", "dap_pct": 100, "urea_pct": 50, "mop_pct": 100},
+      {"stage": "ಮೇಲು ಗೊಬ್ಬರ (30-35 ದಿನಗಳು)", "dap_pct": 0, "urea_pct": 50, "mop_pct": 0}
+    ]
+  },
+  {
+    "crop_code": "jowar",
+    "crop_name_en": "Jowar (Sorghum)",
+    "crop_name_kn": "ಜೋಳ",
+    "crop_type": "cereal",
+    "is_legume": false,
+    "rdf_n_kg_ha": 100.0,
+    "rdf_p2o5_kg_ha": 75.0,
+    "rdf_k2o_kg_ha": 40.0,
+    "source": "UAS Bengaluru Package of Practices (Kharif Hybrid Jowar)",
+    "split_schedule_en": [
+      {"stage": "Basal (At sowing)", "dap_pct": 100, "urea_pct": 50, "mop_pct": 100},
+      {"stage": "Top-dressing (30-35 DAS)", "dap_pct": 0, "urea_pct": 50, "mop_pct": 0}
+    ],
+    "split_schedule_kn": [
+      {"stage": "ಮೂಲ ಗೊಬ್ಬರ (ಬಿತ್ತನೆ ಸಮಯದಲ್ಲಿ)", "dap_pct": 100, "urea_pct": 50, "mop_pct": 100},
+      {"stage": "ಮೇಲು ಗೊಬ್ಬರ (30-35 ದಿನಗಳು)", "dap_pct": 0, "urea_pct": 50, "mop_pct": 0}
+    ]
+  },
+  {
+    "crop_code": "groundnut",
+    "crop_name_en": "Groundnut",
+    "crop_name_kn": "ಶೇಂಗಾ (ನೆಲಗಡಲೆ)",
+    "crop_type": "legume",
+    "is_legume": true,
+    "rdf_n_kg_ha": 25.0,
+    "rdf_p2o5_kg_ha": 50.0,
+    "rdf_k2o_kg_ha": 25.0,
+    "source": "UAS Bengaluru Package of Practices (Groundnut — Legume Starter Dose)",
+    "split_schedule_en": [
+      {"stage": "Basal (At sowing — single starter application)", "dap_pct": 100, "urea_pct": 100, "mop_pct": 100}
+    ],
+    "split_schedule_kn": [
+      {"stage": "ಮೂಲ ಗೊಬ್ಬರ (ಬಿತ್ತನೆ ಸಮಯದಲ್ಲಿ — ಒಂದೇ ಬಾರಿ ಆರಂಭಿಕ ಪ್ರಮಾಣ)", "dap_pct": 100, "urea_pct": 100, "mop_pct": 100}
+    ]
+  },
+  {
+    "crop_code": "red_gram",
+    "crop_name_en": "Red Gram (Tur / Pigeonpea)",
+    "crop_name_kn": "ತೊಗರಿ",
+    "crop_type": "legume",
+    "is_legume": true,
+    "rdf_n_kg_ha": 25.0,
+    "rdf_p2o5_kg_ha": 50.0,
+    "rdf_k2o_kg_ha": 0.0,
+    "source": "UAS Bengaluru Package of Practices (Red Gram — Legume Starter Dose)",
+    "split_schedule_en": [
+      {"stage": "Basal (At sowing — single starter application)", "dap_pct": 100, "urea_pct": 100, "mop_pct": 100}
+    ],
+    "split_schedule_kn": [
+      {"stage": "ಮೂಲ ಗೊಬ್ಬರ (ಬಿತ್ತನೆ ಸಮಯದಲ್ಲಿ — ಒಂದೇ ಬಾರಿ ಆರಂಭಿಕ ಪ್ರಮಾಣ)", "dap_pct": 100, "urea_pct": 100, "mop_pct": 100}
+    ]
+  }
+]
